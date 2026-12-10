@@ -24,10 +24,49 @@ TPLink Managed switch
 
 Netgear Router (VLAN Tagging)
 
+All main OS's are currently Proxmox.
+
+
+# Node 1 InDepth
+This Node was meant to be a sandbox and log collection for my overall Network collecting logs from all nodes and even my main PC all for the sake of learning and developing skills.
+
+
+
+Containers are as follows:
+CT100: Wazuh Dashboard, SIEM Collection and log aggregation.
+
+CT101: Vaultwarden Host with Tailscale for mobile access.
+
+CT102: Kali Linux sandbox, malware analysis and penetration testing CT.
+
+CT103: Intentionally compromised Windows Server with a Keylogger and Trojan inside. (Removed from network for security reasons.)
+
+
+# Node 2 InDepth
+This Node is meant to be a media storage server and Jellyfin hosting.
+
+Containers are as follows:
+ 
+CT100: Jellyfin Server, Media storage, Media Collection.
+
+
+# Node 3 InDepth
+This node is meant to be a collection of various servers ranging from Games to more enterprise familiarity servers.
+
+Containers are as follows:
+
+CT100: Game Server, automatic backup and alerting.
+
+CT101: Apache webserver and MySQL Database familiarity.
+
+CT101 is my sandbox for making and breaking all things server related and developing skills associated with them.
 
 
 
 
+
+# Quick Links
+Here I will place any quick links to better traverse this repo for ease of use.
 
 
 
