@@ -3,9 +3,11 @@
 5-node Wazuh Deployment (1 Manager, 6 Agents) with an intentional compromise testing and automated SOAR response
 
 ## Architecure
-Node 1 - Wazuh Host/Security Labs
-Node 2 - Media Server/Streaming
-Node 3 - Various Servers/ Game Hostings
+Node 1 - Wazuh Host/Security Labs;
+
+Node 2 - Media Server/Streaming;
+
+Node 3 - Various Servers/ Game Hostings;
 
 ## Infrastructure
 2 Dell OptiPlex 3050 Micros- Intel i5-10500T, 32GB DDR4, 2 TB M.2, 1TB SATA SSD
