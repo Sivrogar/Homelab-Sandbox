@@ -22,3 +22,47 @@ To report a security vulnerability, please follow these steps:
 5) Submit the report.
 
 Once I receive the private report notification, I will promptly investigate and assess the reported vulnerability. Please do not disclose any potential vulnerabilities in public repositories, issue trackers, or forums until we have had a chance to review and address the issue.      
+
+
+
+
+
+## Disclosure
+
+This security policy applies to all the code and files within this repository and its dependencies actively maintained by me. 
+If you encounter a security issue in a dependency that is not directly maintained by me, please follow responsible disclosure practices and report it to the respective project.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
