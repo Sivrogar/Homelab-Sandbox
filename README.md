@@ -1,8 +1,20 @@
 # README.md
+
 # Intro
-Hello, this is my documentation for my current homelab setup, as I am a very passionate for IT, Cybersecurity and all things nerdy.
-This repo is also a mean to develop possibly more skills and Document my journey into a hopefully fruitful hobby and career.
-I will include all that I can without breaching my own security and document my infrastructure, notes, errors, corrections and anything else that would be deemed as project worthy.
+
+Welcome to my Homelab documentation. This repository serves as a living record of my infrastructure, projects, and learning journey in IT and Cybersecurity.
+
+I aim to document my infrastructure, lessons learned, errors, and solutions to demonstrate my technical growth and practical skills. All sensitive data has been redacted to maintain security.
+
+
+## Tech Stack
+
+- **Hypervisor:** Proxmox VE
+- **OS:** Debian/Ubuntu (containers), Windows Server (legacy/sandbox)
+- **Security:** Wazuh SIEM, Vaultwarden, Tailscale, Kali Linux
+- **Media:** Jellyfin
+- **Web/DB:** Apache, MySQL
+- **Networking:** VLANs, Netgear Router, TP-Link Managed Switch
 
 
 # Network Topology Showcasing
