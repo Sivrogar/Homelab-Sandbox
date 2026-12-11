@@ -1,10 +1,7 @@
 # Security Policy
 I take the security of my projects very seriously, in the event that a flaw or adjustment can be made to further secure this project or correct any vulnerability feel free to reach out in anyway. 
-I would greatly appreciate it in anyway.
-## Supported Versions
+I would greatly appreciate it.
 
-Use this section to tell people about which versions of your project are
-currently being supported with security updates.
 
 
 ## Reporting a Vulnerability
