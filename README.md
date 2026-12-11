@@ -34,44 +34,87 @@ Netgear Router (VLAN Tagging)
 All main OS's are currently Proxmox.
 
 
-# Node 1 InDepth
-This Node was meant to be a sandbox and log collection for my overall Network collecting logs from all nodes and even my main PC all for the sake of learning and developing skills.
+## Node 1: Security 
 
+## CT100: Security Operations Center (SOC)
 
-
-Containers are as follows:
-CT100: Wazuh Dashboard, SIEM Collection and log aggregation.
-
-CT101: Vaultwarden Host with Tailscale for mobile access.
-
-CT102: Kali Linux sandbox, malware analysis and penetration testing CT.
-
-CT103: Intentionally compromised Windows Server with a Keylogger and Trojan inside. (Removed from network for security reasons.)
-
-
-# Node 2 InDepth
-**Purpose**
-
-Centralized media storage and streaming.
+**Purpose:** Centralized log collection, SIEM monitoring, and security operations
 
 **Containers:**
--Jellyfin Server - Media transcoder and streaming interface
--Media Storage - Persistent Volume for media files
--Media Collection - Library structure and metadata
+- Wazuh Dashboard — SIEM interface for log aggregation and threat detection
+- Log Aggregation — centralized collection from all network nodes
+- Vaultwarden — password manager with Tailscale for secure mobile access
 
-# Node 3 InDepth
-This node is meant to be a collection of various servers ranging from Games to more enterprise familiarity servers.
+**Key Skills Demonstrated:**
+- SIEM deployment and configuration
+- Log aggregation and correlation
+- Threat detection and response
+- Secure remote access (Tailscale)
+- Password management and secrets handling
 
-Containers are as follows:
+## CT102: Security Testing Sandbox
 
-CT100: Game Server, automatic backup and alerting.
+**Purpose:** Safe environment for penetration testing and malware analysis
 
-CT101: Apache webserver and MySQL Database familiarity.
+**Containers:**
+- Kali Linux — penetration testing tools and techniques
+- Malware Analysis — isolated environment for examining malicious software
 
-CT101 is my sandbox for making and breaking all things server related and developing skills associated with them.
+**Key Skills Demonstrated:**
+- Penetration testing methodology
+- Malware behavior analysis
+- Vulnerability assessment
+- Security tool utilization
+- Isolated testing environments
+
+## CT103: Compromised Host Simulation
+
+**Purpose:** Adversary simulation for security testing and incident response practice
+
+**Containers:**
+- Windows Server — intentionally compromised with keylogger and trojan
+
+**Note:** Removed from the network after testing to prevent unauthorized access.
+
+**Key Skills Demonstrated:**
+- Adversary emulation
+- Incident response procedures
+- Compromise detection and eradication
+- Security hardening verification
+
+  
 
 
+## Node 2: Media Server
+**Purpose:** Centralized media storage and streaming.
 
+**Containers:**
+- Jellyfin Server - Media transcoder and streaming interface
+- Media Storage - Persistent Volume for media files
+- Media Collection - Library structure and metadata
+
+
+**Key Skills Demonstrated:**
+- Containerized media server deployment
+- Persistent storage management
+- Network access configuration
+- Media transcoding setup
+  
+## Node 3: Enterprise Server Sandbox
+
+**Purpose:** Development and testing environment for enterprise services
+
+**Containers:**
+- Apache Web Server — HTTP server configuration and management
+- MySQL Database — database administration and optimization
+- Game Server — multiplayer server setup with monitoring
+
+**Key Skills Demonstrated:**
+- Web server configuration and security
+- Database management and backup strategies
+- Service monitoring and alerting
+- Automated backup procedures
+- Development and troubleshooting methodology
 
 
 # Quick Links
