@@ -136,7 +136,9 @@ Here I will place any quick links to better traverse this repo for ease of use.
 
 
 
+## Disclaimer
 
+This repository contains documentation of a personal homelab environment. All configurations are for educational purposes. Any references to security tools are for authorized testing only.
 
 
 
