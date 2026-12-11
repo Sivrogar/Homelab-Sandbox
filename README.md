@@ -50,12 +50,14 @@ CT103: Intentionally compromised Windows Server with a Keylogger and Trojan insi
 
 
 # Node 2 InDepth
-This Node is meant to be a media storage server and Jellyfin hosting.
+**Purpose**
 
-Containers are as follows:
- 
-CT100: Jellyfin Server, Media storage, Media Collection.
+Centralized media storage and streaming.
 
+**Containers:**
+-Jellyfin Server - Media transcoder and streaming interface
+-Media Storage - Persistent Volume for media files
+-Media Collection - Library structure and metadata
 
 # Node 3 InDepth
 This node is meant to be a collection of various servers ranging from Games to more enterprise familiarity servers.
